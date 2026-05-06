@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>European Car Cartel — Shepparton's BMW, Audi & Mercedes Specialist</title>
+<meta name="description" content="Shepparton's European car specialist. BMW, Audi, Mercedes & VW servicing and repairs by Frankie at European Car Cartel. Call 0408 005 980.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --primary:#1A1A2E;
+  --secondary:#C8A84B;
+  --accent:#D72638;
+  --neutral:#F2F0EB;
+  --ink:#1A1A2E;
+}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;color:var(--ink);background:var(--neutral);line-height:1.6;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Barlow Condensed',sans-serif;font-weight:800;letter-spacing:.5px;line-height:1.05;text-transform:uppercase}
+
+/* CHAMFERED PANEL — the recurring brand element */
+.chamfer{clip-path:polygon(0 0, calc(100% - 38px) 0, 100% 38px, 100% 100%, 38px 100%, 0 calc(100% - 38px))}
+.chamfer-tl{clip-path:polygon(38px 0, 100% 0, 100% 100%, 0 100%, 0 38px)}
+.chamfer-br{clip-path:polygon(0 0, 100% 0, 100% calc(100% - 38px), calc(100% - 38px) 100%, 0 100%)}
+.chamfer-sm{clip-path:polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 18px 100%, 0 calc(100% - 18px))}
+
+/* NAV */
+nav.topnav{position:sticky;top:0;z-index:1000;background:var(--primary);border-bottom:3px solid var(--secondary)}
+.nav-wrap{max-width:1300px;margin:0 auto;padding:18px 28px;display:flex;justify-content:space-between;align-items:center}
+.brand{font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:1.5rem;color:var(--neutral);text-transform:uppercase;letter-spacing:2px;display:flex;align-items:center;gap:10px}
+.brand span{color:var(--secondary)}
+.brand i{color:var(--accent)}
+.nav-links{display:flex;gap:8px;list-style:none;align-items:center}
+.nav-links a{color:var(--neutral);text-decoration:none;font-weight:500;font-size:.92rem;padding:10px 14px;transition:.2s;text-transform:uppercase;letter-spacing:1px;font-family:'Barlow Condensed',sans-serif;font-size:1rem}
+.nav-links a:hover{color:var(--secondary)}
+.nav-cta{background:var(--accent);color:#fff!important;padding:12px 18px!important;clip-path:polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px))}
+.nav-cta:hover{background:var(--secondary);color:var(--primary)!important}
+.hamburger{display:none;background:none;border:none;color:var(--neutral);font-size:1.6rem;cursor:pointer;width:48px;height:48px}
+
+/* HERO — diagonal split */
+.hero{position:relative;overflow:hidden;background:var(--primary);min-height:88vh;display:flex;align-items:center}
+.hero::before{content:"";position:absolute;inset:0;background:var(--secondary);clip-path:polygon(55% 0, 100% 0, 100% 100%, 30% 100%);z-index:1}
+.hero::after{content:"";position:absolute;top:0;bottom:0;left:52%;width:6px;background:var(--accent);transform:skewX(-18deg);transform-origin:top;z-index:2}
+.hero-grid{position:relative;z-index:3;max-width:1300px;margin:0 auto;padding:80px 28px;display:grid;grid-template-columns:1.2fr 1fr;gap:50px;width:100%;align-items:center}
+.hero-card{background:rgba(26,26,46,.55);backdrop-filter:blur(4px);padding:48px;border-left:4px solid var(--accent)}
+.hero-tag{display:inline-block;background:var(--accent);color:#fff;padding:7px 16px;font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:2.5px;font-size:.85rem;margin-bottom:22px;clip-path:polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px))}
+.hero h1{font-size:clamp(2.2rem,5.4vw,4.4rem);color:var(--neutral);margin-bottom:24px}
+.hero h1 em{font-style:normal;color:var(--secondary)}
+.hero p{color:var(--neutral);font-size:clamp(1rem,1.4vw,1.15rem);margin-bottom:32px;max-width:560px}
+.hero-ctas{display:flex;gap:16px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:1rem;text-decoration:none;border:none;cursor:pointer;transition:.25s;min-height:48px}
+.btn-primary{background:var(--accent);color:#fff;clip-path:polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 14px 100%, 0 calc(100% - 14px))}
+.btn-primary:hover{background:var(--neutral);color:var(--primary)}
+.btn-secondary{background:var(--neutral);color:var(--primary);clip-path:polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 14px 100%, 0 calc(100% - 14px))}
+.btn-secondary:hover{background:var(--secondary)}
+
+.hero-panel{position:relative;z-index:3;background:var(--primary);padding:36px;color:var(--neutral);border:2px solid var(--accent)}
+.hero-panel.chamfer{}
+.hero-panel h3{font-size:1.8rem;color:var(--secondary);margin-bottom:18px}
+.marque-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.marque-list li{display:flex;align-items:center;gap:10px;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:1.15rem;letter-spacing:1px;text-transform:uppercase}
+.marque-list li::before{content:"";width:14px;height:14px;background:var(--accent);clip-path:polygon(0 0, 100% 0, 100% 70%, 70% 100%, 0 100%);flex-shrink:0}
+
+/* SECTION SHELL */
+section{padding:90px 28px;position:relative}
+.container{max-width:1300px;margin:0 auto}
+.section-head{text-align:center;margin-bottom:60px}
+.section-tag{display:inline-block;background:var(--primary);color:var(--secondary);padding:6px 14px;font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:3px;font-size:.8rem;margin-bottom:18px;clip-path:polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px))}
+.section-head h2{font-size:clamp(2rem,4vw,3.2rem);color:var(--primary)}
+.section-head h2 em{font-style:normal;color:var(--accent)}
+
+/* ABOUT */
+.about{background:var(--neutral)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.about-visual{background:var(--primary);padding:60px 40px;color:var(--neutral);position:relative;min-height:420px;display:flex;flex-direction:column;justify-content:space-between}
+.about-visual::after{content:"";position:absolute;top:30px;right:30px;width:80px;height:80px;background:var(--accent);clip-path:polygon(0 0, 100% 0, 100% 60%, 60% 100%, 0 100%)}
+.about-visual h3{font-size:2.4rem;line-height:1;color:var(--secondary)}
+.about-visual h3 span{display:block;color:var(--neutral);font-size:1.2rem;margin-top:8px;letter-spacing:3px}
+.about-visual .frankie-mark{font-family:'Barlow Condensed',sans-serif;font-size:5rem;font-weight:900;line-height:.9;color:var(--neutral);margin-top:30px}
+.about-visual .frankie-mark em{font-style:normal;color:var(--accent)}
+.about-text h2{font-size:clamp(1.8rem,3.4vw,2.6rem);color:var(--primary);margin-bottom:24px}
+.about-text p{margin-bottom:28px;font-size:1.05rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.stat{background:var(--primary);color:var(--neutral);padding:24px 18px;text-align:center}
+.stat .num{font-family:'Barlow Condensed',sans-serif;font-size:2.2rem;font-weight:900;color:var(--secondary);line-height:1}
+.stat .lbl{font-size:.78rem;text-transform:uppercase;letter-spacing:1.5px;margin-top:8px;font-weight:500}
+
+/* SELLING POINTS — card stack mosaic */
+.usp{background:var(--primary);color:var(--neutral)}
+.usp .section-head h2{color:var(--neutral)}
+.usp .section-head h2 em{color:var(--secondary)}
+.usp .section-tag{background:var(--accent);color:#fff}
+.usp-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.usp-card{background:var(--neutral);color:var(--primary);padding:38px 34px;position:relative}
+.usp-card:nth-child(1){background:var(--neutral)}
+.usp-card:nth-child(2){background:var(--secondary)}
+.usp-card:nth-child(3){background:var(--secondary)}
+.usp-card:nth-child(4){background:var(--neutral)}
+.usp-icon{width:62px;height:62px;background:var(--primary);color:var(--secondary);display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:22px;clip-path:polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px))}
+.usp-card h3{font-size:1.55rem;margin-bottom:12px;color:var(--primary)}
+.usp-card p{font-size:.98rem}
+
+/* SERVICES */
+.services{background:var(--neutral)}
+.svc-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:22px}
+.svc-card{background:#fff;padding:36px 30px;border-top:5px solid var(--accent);position:relative;grid-column:span 2}
+.svc-card:nth-child(4){grid-column:span 3}
+.svc-card:nth-child(5){grid-column:span 3}
+.svc-card .num{position:absolute;top:18px;right:22px;font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:2.4rem;color:var(--secondary);opacity:.5}
+.svc-card h3{font-size:1.5rem;color:var(--primary);margin-bottom:14px;padding-right:50px}
+.svc-card p{font-size:.97rem}
+.svc-card .badge{display:inline-block;background:var(--primary);color:var(--secondary);padding:4px 12px;font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.72rem;margin-bottom:14px;clip-path:polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 8px 100%, 0 calc(100% - 8px))}
+
+/* TESTIMONIALS */
+.tst{background:var(--secondary);position:relative;overflow:hidden}
+.tst::before{content:"";position:absolute;top:0;left:0;width:100%;height:60px;background:var(--neutral);clip-path:polygon(0 0, 100% 0, 100% 100%, 0 0)}
+.tst::after{content:"";position:absolute;bottom:0;right:0;width:100%;height:60px;background:var(--neutral);clip-path:polygon(100% 0, 100% 100%, 0 100%)}
+.tst-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.tst-card{background:var(--primary);color:var(--neutral);padding:36px 32px;position:relative}
+.stars{color:var(--secondary);font-size:1rem;margin-bottom:16px;letter-spacing:3px}
+.tst-card blockquote{font-family:'Barlow Condensed',sans-serif;font-size:1.3rem;line-height:1.35;font-weight:500;margin-bottom:22px}
+.tst-card .reviewer{display:flex;align-items:center;gap:14px;border-top:1px solid rgba(242,240,235,.2);padding-top:18px}
+.avatar{width:46px;height:46px;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:1.2rem;clip-path:polygon(0 0, calc(100% - 9px) 0, 100% 9px, 100% 100%, 9px 100%, 0 calc(100% - 9px))}
+.reviewer-name{font-weight:700;color:var(--secondary);text-transform:uppercase;letter-spacing:1px;font-size:.9rem}
+
+/* PROCESS */
+.proc{background:var(--primary);color:var(--neutral)}
+.proc .section-head h2{color:var(--neutral)}
+.proc .section-head h2 em{color:var(--secondary)}
+.proc .section-tag{background:var(--accent);color:#fff}
+.proc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.proc-card{background:rgba(242,240,235,.04);border:1px solid rgba(200,168,75,.3);padding:34px 26px;position:relative}
+.proc-num{font-family:'Barlow Condensed',sans-serif;font-size:4.5rem;font-weight:900;color:var(--accent);line-height:.9;margin-bottom:14px}
+.proc-card h3{color:var(--secondary);font-size:1.4rem;margin-bottom:12px}
+.proc-card p{font-size:.95rem;color:var(--neutral)}
+
+/* FAQ */
+.faq{background:var(--neutral)}
+.faq-list{max-width:880px;margin:0 auto}
+.faq-item{background:#fff;margin-bottom:14px;border-left:4px solid var(--accent)}
+.faq-q{width:100%;background:none;border:none;padding:22px 26px;text-align:left;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1.25rem;color:var(--primary);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;text-transform:uppercase;letter-spacing:1px;min-height:48px}
+.faq-q i{color:var(--accent);transition:.3s;flex-shrink:0}
+.faq-item.open .faq-q i{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 26px}
+.faq-a p{padding:0 0 22px 0;font-size:1rem}
+.faq-item.open .faq-a{max-height:400px}
+
+/* HOURS LOCATION */
+.hl{background:var(--primary);color:var(--neutral)}
+.hl .section-head h2{color:var(--neutral)}
+.hl .section-head h2 em{color:var(--secondary)}
+.hl .section-tag{background:var(--secondary);color:var(--primary)}
+.hl-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:30px}
+.hours-card{background:var(--neutral);color:var(--primary);padding:40px}
+.hours-card h3{font-size:1.8rem;margin-bottom:24px;color:var(--primary);display:flex;align-items:center;gap:12px}
+.hours-card h3 i{color:var(--accent)}
+.hours-list{list-style:none}
+.hours-list li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px dashed rgba(26,26,46,.2);font-size:1rem}
+.hours-list li:last-child{border:none}
+.hours-list li strong{font-family:'Barlow Condensed',sans-serif;font-size:1.15rem;text-transform:uppercase;letter-spacing:1px}
+.hours-list li span{color:var(--accent);font-weight:700}
+.addr-bar{margin-top:24px;padding:18px;background:var(--primary);color:var(--neutral);display:flex;align-items:center;gap:14px;clip-path:polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 16px 100%, 0 calc(100% - 16px))}
+.addr-bar i{color:var(--secondary);font-size:1.4rem}
+.map-card{aspect-ratio:1/1;overflow:hidden;border:3px solid var(--secondary)}
+.map-card iframe{width:100%;height:100%;border:0;display:block}
+
+/* CONTACT */
+.contact{background:var(--neutral);position:relative}
+.contact-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:30px}
+.contact-main{background:var(--primary);color:var(--neutral);padding:60px 50px;position:relative}
+.contact-main::before{content:"";position:absolute;top:0;right:0;width:140px;height:140px;background:var(--accent);clip-path:polygon(100% 0, 100% 100%, 0 0)}
+.contact-main h3{font-size:2.2rem;color:var(--secondary);margin-bottom:14px;position:relative}
+.contact-main p{margin-bottom:30px;position:relative}
+.call-card{background:var(--accent);color:#fff;padding:28px 30px;text-decoration:none;display:flex;align-items:center;gap:20px;margin-bottom:18px;transition:.25s;clip-path:polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 18px 100%, 0 calc(100% - 18px))}
+.call-card:hover{background:var(--secondary);color:var(--primary)}
+.call-card i{font-size:2rem}
+.call-card .lbl{font-size:.78rem;text-transform:uppercase;letter-spacing:2px;font-weight:500}
+.call-card .num{font-family:'Barlow Condensed',sans-serif;font-size:2rem;font-weight:900;line-height:1}
+.mail-card{background:var(--neutral);color:var(--primary);padding:24px 30px;text-decoration:none;display:flex;align-items:center;gap:18px;transition:.25s;clip-path:polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 16px 100%, 0 calc(100% - 16px))}
+.mail-card:hover{background:var(--secondary)}
+.mail-card i{font-size:1.5rem;color:var(--accent)}
+.mail-card .num{font-family:'Barlow Condensed',sans-serif;font-size:1.3rem;font-weight:700}
+
+.contact-side{background:var(--secondary);padding:50px 40px;color:var(--primary)}
+.contact-side h4{font-size:1.4rem;margin-bottom:20px;color:var(--primary)}
+.contact-side ul{list-style:none}
+.contact-side li{padding:14px 0;border-bottom:1px dashed rgba(26,26,46,.3);display:flex;gap:12px;align-items:flex-start}
+.contact-side li i{color:var(--accent);margin-top:4px}
+.contact-side li:last-child{border:none}
+
+/* FOOTER */
+footer{background:var(--primary);color:var(--neutral);padding:50px 28px 28px;border-top:4px solid var(--accent)}
+.foot-wrap{max-width:1300px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;margin-bottom:30px}
+.foot-wrap h5{color:var(--secondary);font-size:1.1rem;margin-bottom:14px}
+.foot-wrap p,.foot-wrap a{color:var(--neutral);text-decoration:none;font-size:.95rem;line-height:1.9}
+.foot-wrap a:hover{color:var(--secondary)}
+.foot-wrap ul{list-style:none}
+.copy{max-width:1300px;margin:0 auto;padding-top:24px;border-top:1px solid rgba(242,240,235,.15);text-align:center;font-size:.85rem;color:rgba(242,240,235,.6)}
+
+/* RESPONSIVE */
+@media (max-width:768px){
+  .hamburger{display:block}
+  .nav-links{position:fixed;top:78px;right:0;left:0;background:var(--primary);flex-direction:column;padding:20px;gap:8px;border-bottom:3px solid var(--secondary);transform:translateY(-150%);transition:transform .35s ease;align-items:stretch}
+  .nav-links.open{transform:translateY(0)}
+  .nav-links a{padding:14px;width:100%;text-align:center}
+  .hero{min-height:auto;padding:40px 0}
+  .hero::before{clip-path:polygon(0 75%, 100% 60%, 100% 100%, 0 100%)}
+  .hero::after{display:none}
+  .hero-grid{grid-template-columns:1fr;padding:40px 22px;gap:30px}
+  .hero-card{padding:30px 24px}
+  .about-grid,.contact-grid,.hl-grid{grid-template-columns:1fr;gap:24px}
+  .usp-grid,.tst-grid{grid-template-columns:1fr}
+  .proc-grid{grid-template-columns:1fr 1fr}
+  .svc-grid{grid-template-columns:1fr}
+  .svc-card,.svc-card:nth-child(4),.svc-card:nth-child(5){grid-column:span 1}
+  .foot-wrap{grid-template-columns:1fr;gap:24px}
+  section{padding:60px 22px}
+  .contact-main{padding:40px 28px}
+  .marque-list{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .nav-wrap{padding:14px 18px}
+  .brand{font-size:1.15rem;letter-spacing:1px}
+  .hero-card{padding:26px 20px}
+  .hero-ctas{flex-direction:column;align-items:stretch}
+  .btn{justify-content:center}
+  .stats{grid-template-columns:1fr;gap:10px}
+  .proc-grid{grid-template-columns:1fr}
+  .about-visual{padding:40px 28px}
+  .about-visual .frankie-mark{font-size:3.5rem}
+  .tst-card blockquote{font-size:1.1rem}
+}
+</style>
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="nav-wrap">
+    <a href="#top" class="brand"><i class="fa-solid fa-gears"></i> EUROPEAN <span>CAR CARTEL</span></a>
+    <button class="hamburger" id="hamburger" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="tel:0408005980" class="nav-cta"><i class="fa-solid fa-phone"></i> 0408 005 980</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-grid">
+    <div class="hero-card chamfer">
+      <span class="hero-tag"><i class="fa-solid fa-bolt"></i> Shepparton • Goulburn Valley</span>
+      <h1>Specialist <em>European</em> Car Care — Run by a Mechanic Who Actually <em>Picks Up the Phone</em></h1>
+      <p>European Car Cartel is the Goulburn Valley's dedicated BMW, Audi, Mercedes and VAG workshop, where Frankie looks after your car like it's his own — based on Shelby Court, Shepparton.</p>
+      <div class="hero-ctas">
+        <a href="tel:0408005980" class="btn btn-primary"><i class="fa-solid fa-phone-volume"></i> Call Frankie Now</a>
+        <a href="#contact" class="btn btn-secondary"><i class="fa-solid fa-calendar-check"></i> Book Your Car In</a>
+      </div>
+    </div>
+    <div class="hero-panel chamfer">
+      <h3>Marques We Live In</h3>
+      <ul class="marque-list">
+        <li>BMW</li>
+        <li>Audi</li>
+        <li>Mercedes-Benz</li>
+        <li>Volkswagen</li>
+        <li>Porsche</li>
+        <li>Skoda</li>
+        <li>SEAT</li>
+        <li>AMG / M / RS</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual chamfer">
+        <div>
+          <h3>Workshop Owner<span>Spanner in Hand</span></h3>
+        </div>
+        <div class="frankie-mark">FRANK<em>IE.</em></div>
+      </div>
+      <div class="about-text">
+        <span class="section-tag">About the Workshop</span>
+        <h2>Meet Frankie — The Bloke Behind the Spanner</h2>
+        <p>European Car Cartel started because regional Victoria deserves better than dealership wait times and generalist guesswork when it comes to European vehicles. Frankie runs the workshop personally, sending customers photos and videos of every part he's working on so you actually understand what's happening with your car.</p>
+        <p>Whether it's a BMW X5 needing a tricky diagnosis or an Audi due for a proper service, you deal directly with him from the first call to the keys back in your hand. It's old-school service with the technical know-how a modern European car genuinely needs.</p>
+        <div class="stats">
+          <div class="stat chamfer-sm"><div class="num">100%</div><div class="lbl">European Specialist</div></div>
+          <div class="stat chamfer-sm"><div class="num">7 Days</div><div class="lbl">Available a Week</div></div>
+          <div class="stat chamfer-sm"><div class="num">5★</div><div class="lbl">Customer Rated</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- USP -->
+<section class="usp" id="why">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">Why ECC</span>
+      <h2>Built On <em>Communication</em>, Not Excuses</h2>
+    </div>
+    <div class="usp-grid">
+      <div class="usp-card chamfer">
+        <div class="usp-icon"><i class="fa-solid fa-user-gear"></i></div>
+        <h3>You Deal Directly With Frankie</h3>
+        <p>No service advisors, no chain of Chinese whispers — you ring the workshop and you talk to the bloke turning the spanners. That's why customers stick around.</p>
+      </div>
+      <div class="usp-card chamfer">
+        <div class="usp-icon"><i class="fa-solid fa-camera"></i></div>
+        <h3>Photo & Video Updates on Every Job</h3>
+        <p>You'll see exactly what's wrong with your car before any work is signed off. No surprises on the invoice and no being told to just trust the mechanic.</p>
+      </div>
+      <div class="usp-card chamfer">
+        <div class="usp-icon"><i class="fa-solid fa-phone-volume"></i></div>
+        <h3>Available 7 Days, Anywhere</h3>
+        <p>Customers call Frankie from interstate, from the side of the highway, from the driveway on a Sunday — and he answers. Real support when you actually need it.</p>
+      </div>
+      <div class="usp-card chamfer">
+        <div class="usp-icon"><i class="fa-solid fa-handshake"></i></div>
+        <h3>Fair Pricing, No Compromise on Quality</h3>
+        <p>European servicing without the Melbourne dealer price tag, and without the corner-cutting some country workshops fall back on. Quality parts, proper torque specs, done right.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">Workshop Services</span>
+      <h2>Specialist Work, <em>Honestly</em> Delivered</h2>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card chamfer">
+        <span class="num">01</span>
+        <span class="badge">BMW</span>
+        <h3>BMW Diagnostics & Repairs</h3>
+        <p>From F-Series electronics to driveline issues, Frankie diagnoses and repairs BMWs properly the first time. You'll get photos and videos of the fault before any work is approved.</p>
+      </div>
+      <div class="svc-card chamfer">
+        <span class="num">02</span>
+        <span class="badge">VAG Group</span>
+        <h3>Audi & Volkswagen Servicing</h3>
+        <p>Logbook servicing and mechanical work for the entire VAG family — Audi, VW, Skoda and SEAT. Genuine or quality OEM parts, with honest advice on what your car actually needs.</p>
+      </div>
+      <div class="svc-card chamfer">
+        <span class="num">03</span>
+        <span class="badge">Mercedes-Benz</span>
+        <h3>Mercedes-Benz Workshop</h3>
+        <p>Specialist servicing and repairs for Mercedes-Benz across petrol, diesel and AMG variants. Workshop equipment and software built for the brand, not adapted from generalist tooling.</p>
+      </div>
+      <div class="svc-card chamfer">
+        <span class="num">04</span>
+        <span class="badge">ECC Motorsports</span>
+        <h3>Performance & Motorsport Work</h3>
+        <p>Under the ECC Motorsports banner, Frankie handles performance upgrades, tuning support and track-prep work for European platforms. Proper engineering, not bolt-on guesswork.</p>
+      </div>
+      <div class="svc-card chamfer">
+        <span class="num">05</span>
+        <span class="badge">Buyer Protection</span>
+        <h3>Pre-Purchase Inspections</h3>
+        <p>Thinking of buying a used European car around Shepparton or further afield? Get a specialist's eyes over it first, with a full photo-and-video report on what you're really looking at.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="tst">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">Customer Word</span>
+      <h2>What Goulburn Valley <em>Drivers Are Saying</em></h2>
+    </div>
+    <div class="tst-grid">
+      <div class="tst-card chamfer">
+        <div class="stars">★★★★★</div>
+        <blockquote>"Fantastic job on my BMW X5 F15, got the issue rectified quickly and fixed in 2 days. Perfect communication by the main man Frankie himself with explanations and photos/videos about every part that had…"</blockquote>
+        <div class="reviewer"><div class="avatar">RK</div><div><div class="reviewer-name">Rainer Kuurmann</div><div style="font-size:.82rem;opacity:.7">BMW X5 F15 Owner</div></div></div>
+      </div>
+      <div class="tst-card chamfer">
+        <div class="stars">★★★★★</div>
+        <blockquote>"Couldn't recommend Frankie more, amazing service and excellent price never compromises on service or quality of work. So glad I have found him. Any issues or worries I call him from wherever I am…"</blockquote>
+        <div class="reviewer"><div class="avatar">DP</div><div><div class="reviewer-name">Danielle Parsons</div><div style="font-size:.82rem;opacity:.7">Long-Term Customer</div></div></div>
+      </div>
+      <div class="tst-card chamfer">
+        <div class="stars">★★★★★</div>
+        <blockquote>"Very good service and amazing work 100% recommend people to come can get there car done by ECC Motorsports."</blockquote>
+        <div class="reviewer"><div class="avatar">KB</div><div><div class="reviewer-name">Khan Benice</div><div style="font-size:.82rem;opacity:.7">ECC Motorsports Client</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="proc" id="process">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">How It Works</span>
+      <h2>Four Steps, <em>No Runaround</em></h2>
+    </div>
+    <div class="proc-grid">
+      <div class="proc-card chamfer">
+        <div class="proc-num">01</div>
+        <h3>Give Frankie a Call</h3>
+        <p>Ring 0408 005 980 and have a proper chat about what your car is doing — no booking systems or call centres in the way.</p>
+      </div>
+      <div class="proc-card chamfer">
+        <div class="proc-num">02</div>
+        <h3>Drop It Into Shelby Court</h3>
+        <p>Bring the car into the Shepparton workshop at a time that suits, and Frankie will get it up on the hoist for a proper look.</p>
+      </div>
+      <div class="proc-card chamfer">
+        <div class="proc-num">03</div>
+        <h3>See the Problem Yourself</h3>
+        <p>You'll get photos and videos straight to your phone showing exactly what's been found and what it'll take to put right.</p>
+      </div>
+      <div class="proc-card chamfer">
+        <div class="proc-num">04</div>
+        <h3>Drive Away Sorted</h3>
+        <p>Once you've approved the work, the job is done properly with quality parts and you're back on the road with full peace of mind.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">FAQ</span>
+      <h2>Straight <em>Answers</em>, No Waffle</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q"><span>Do you only work on European cars?</span><i class="fa-solid fa-plus"></i></button>
+        <div class="faq-a"><p>European makes are our specialty — BMW, Audi, Mercedes-Benz, VW, Porsche and the rest of the VAG family. It's where our diagnostic gear, training and parts network are focused, so that's where we deliver the best result.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>Will servicing with you affect my new car warranty?</span><i class="fa-solid fa-plus"></i></button>
+        <div class="faq-a"><p>No. Under Australian Consumer Law, you're entitled to have your logbook servicing done by any qualified workshop using approved parts, and your manufacturer's warranty stays intact. We stamp your book and keep all the records.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>Do you travel to customers outside Shepparton?</span><i class="fa-solid fa-plus"></i></button>
+        <div class="faq-a"><p>The workshop is based on Shelby Court in Shepparton, and we look after customers from right across the Goulburn Valley — Mooroopna, Tatura, Kyabram, Numurkah and beyond. Plenty of clients travel up from Melbourne too because the right specialist is worth the drive.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>How do I get a quote?</span><i class="fa-solid fa-plus"></i></button>
+        <div class="faq-a"><p>Easiest way is to call Frankie directly on 0408 005 980 and describe what's going on. For most jobs we'll need to see the car first, but you'll always get a clear quote with photo evidence before any work begins.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOURS / LOCATION -->
+<section class="hl" id="location">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">Hours & Location</span>
+      <h2>Open <em>Every Day</em>, On Shelby Court</h2>
+    </div>
+    <div class="hl-grid">
+      <div class="hours-card chamfer">
+        <h3><i class="fa-solid fa-clock"></i> Workshop Hours</h3>
+        <ul class="hours-list">
+          <li><strong>Monday</strong><span>Open 24 Hours</span></li>
+          <li><strong>Tuesday</strong><span>Open 24 Hours</span></li>
+          <li><strong>Wednesday</strong><span>Open 24 Hours</span></li>
+          <li><strong>Thursday</strong><span>Open 24 Hours</span></li>
+          <li><strong>Friday</strong><span>Open 24 Hours</span></li>
+          <li><strong>Saturday</strong><span>Open 24 Hours</span></li>
+          <li><strong>Sunday</strong><span>Open 24 Hours</span></li>
+        </ul>
+        <div class="addr-bar"><i class="fa-solid fa-location-dot"></i><div><strong>Shelby Ct</strong><br>Shepparton VIC 3630, Australia</div></div>
+      </div>
+      <div class="map-card chamfer">
+        <iframe src="https://www.google.com/maps?q=Shelby+Ct+Shepparton+VIC+3630&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="ECC Workshop Location"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">Get in Touch</span>
+      <h2>Talk to <em>Frankie</em> Direct</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-main chamfer">
+        <h3>Pick Up the Phone — He'll Answer.</h3>
+        <p>The fastest way to get your European car sorted. No portals, no forms in a queue. Frankie will hear what's going on, give you straight advice, and book it in.</p>
+        <a href="tel:0408005980" class="call-card">
+          <i class="fa-solid fa-phone-volume"></i>
+          <div><div class="lbl">Call the Workshop</div><div class="num">0408 005 980</div></div>
+        </a>
+        <a href="mailto:info@europeancarcartel.com.au?subject=Booking%20Enquiry" class="mail-card">
+          <i class="fa-solid fa-envelope"></i>
+          <div><div class="lbl" style="font-size:.75rem;text-transform:uppercase;letter-spacing:2px;color:var(--accent)">Email Frankie</div><div class="num">Send a Booking Enquiry</div></div>
+        </a>
+      </div>
+      <div class="contact-side chamfer">
+        <h4>Workshop Details</h4>
+        <ul>
+          <li><i class="fa-solid fa-location-dot"></i><div><strong>Address</strong><br>Shelby Ct, Shepparton VIC 3630</div></li>
+          <li><i class="fa-solid fa-clock"></i><div><strong>Hours</strong><br>Open 24/7 — Phone Always On</div></li>
+          <li><i class="fa-solid fa-car"></i><div><strong>Specialty</strong><br>BMW · Audi · Mercedes · VAG</div></li>
+          <li><i class="fa-solid fa-flag-checkered"></i><div><strong>ECC Motorsports</strong><br>Performance & Track Prep</div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-wrap">
+    <div>
+      <h5>European Car Cartel</h5>
+      <p>The Goulburn Valley's dedicated European workshop. Run by Frankie, on Shelby Court, Shepparton. BMW, Audi, Mercedes-Benz and the entire VAG family — looked after the way they should be.</p>
+    </div>
+    <div>
+      <h5>Workshop</h5>
+      <ul>
+        <li><a href="#about">About Frankie</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#process">Our Process</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Contact</h5>
+      <ul>
+        <li><a href="tel:0408005980"><i class="fa-solid fa-phone"></i> 0408 005 980</a></li>
+        <li><i class="fa-solid fa-location-dot"></i> Shelby Ct, Shepparton VIC 3630</li>
+        <li><i class="fa-solid fa-clock"></i> Open 7 Days</li>
+      </ul>
+    </div>
+  </div>
+  <div class="copy">© 2026 European Car Cartel. All rights reserved. ECC Motorsports — Shepparton, Victoria.</div>
+</footer>
+
+<script>
+// Hamburger
+const hb=document.getElementById('hamburger');
+const nl=document.getElementById('navLinks');
+hb.addEventListener('click',()=>{
+  nl.classList.toggle('open');
+  const i=hb.querySelector('i');
+  i.classList.toggle('fa-bars');
+  i.classList.toggle('fa-xmark');
+});
+document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',()=>{
+  nl.classList.remove('open');
+  const i=hb.querySelector('i');
+  i.classList.add('fa-bars');i.classList.remove('fa-xmark');
+}));
+
+// FAQ
+document.querySelectorAll('.faq-q').forEach(b=>{
+  b.addEventListener('click',()=>{
+    b.parentElement.classList.toggle('open');
+  });
+});
+</script>
+</body>
+</html>
